@@ -15,6 +15,10 @@ updates:
       - dependency-name: typescript
         versions:
           - ">=6.1.0"
+      # ts-loader 10 requires TypeScript 7, which typescript-eslint does not yet support.
+      - dependency-name: ts-loader
+        versions:
+          - ">=10.0.0"
 
   - package-ecosystem: github-actions
     directory: /
